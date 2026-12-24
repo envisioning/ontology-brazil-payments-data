@@ -1,7 +1,7 @@
 {
   "slug": "brazil-payments",
   "repo_dir": "",
-  "registry_count": 1599,
+  "registry_count": 1563,
   "org": {
     "id": "org:brazil-payments",
     "name": "Infraestrutura Financeira e de Pagamentos do Brasil",
@@ -76,7 +76,7 @@
     },
     "updated_at": "2026-12-20T00:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M1 1H8v1H1Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M1 2H9v1H1Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M1 3H10v1H1Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M1 4H5v1H1Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M1 5H4v1H1ZM8 5H11v1H8Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M1 6H4v1H1ZM8 6H11v1H8Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M7 7H11v1H7Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M2 8H11v1H2Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M3 9H11v1H3Z\"/></g><g style=\"animation-delay:405ms\"><path d=\"M4 10H11v1H4Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n\n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n\n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"2\" cy=\"2\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"2 2\" style=\"--x:21.428571428571427%;--y:21.428571428571427%;animation-delay:0ms\" d=\"M0 0H8L12 4H4V7H0Z\"/></g><g transform=\"rotate(180 6 6)\"><circle cx=\"2\" cy=\"2\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"2 2\" style=\"--x:21.428571428571427%;--y:21.428571428571427%;animation-delay:85ms\" d=\"M0 0H8L12 4H4V7H0Z\"/></g></svg>",
   "translations": {
     "en": {
       "No Brasil, pessoas e empresas pagam, transferem dinheiro e compartilham dados bancários por sistemas comuns, como o Pix e o Open Finance, com regras do Banco Central. Este mapa acompanha o que novas regras e tecnologias mudam para bancos, fintechs e lojistas.": "In Brazil, people and companies pay, send money and share bank data through common systems such as Pix and Open Finance, under the rules of the central bank. This map follows what new rules and technologies change for banks, fintechs and merchants.",
@@ -347,39 +347,25 @@
       "New Pix features increase exposure to fraud and to consumer-protection disputes: Pix Automático (including salary accounts), possible installment products, and offline contactless payments. Refund and dispute tools such as MED 2.0 need to keep up.": "Novos recursos do Pix aumentam a exposição a fraudes e a disputas de proteção ao consumidor: Pix Automático (inclusive em contas-salário), possíveis produtos de parcelamento e pagamentos por aproximação offline. As ferramentas de devolução e disputa, como o MED 2.0, precisam acompanhar.",
       "A comparable model of interlinked national instant-payment systems, relevant as a reference design for how Pix could connect abroad.": "Um modelo comparável de sistemas nacionais de pagamento instantâneo interligados, relevante como referência de desenho para a forma como o Pix poderia se conectar ao exterior.",
       "ASEAN Cross-Border QR Payment Network": "Rede ASEAN de pagamentos internacionais por QR",
-      "Five ASEAN national payment systems (PromptPay, PayNow, QRIS, DuitNow, KHQR) are interlinked for real-time cross-border transfers, reducing settlement from days to seconds.": "Cinco sistemas nacionais de pagamento da ASEAN (PromptPay, PayNow, QRIS, DuitNow, KHQR) estão interligados para transferências internacionais em tempo real, reduzindo a liquidação de dias para segundos.",
       "mBridge Cross-Border CBDC Platform": "Plataforma mBridge de CBDC entre países",
-      "Project mBridge, connecting central banks of the UAE, Saudi Arabia, China, Hong Kong, and Thailand, went live in 2025 as the world's first commercial cross-border CBDC payment system, enabling instant settlement that bypasses SWIFT": "O Projeto mBridge, que conecta os bancos centrais dos Emirados Árabes Unidos, da Arábia Saudita, da China, de Hong Kong e da Tailândia, entrou em operação em 2025 como o primeiro sistema comercial de pagamentos internacionais com CBDC do mundo, permitindo liquidação instantânea sem passar pelo SWIFT",
       "Pan-African Payment and Settlement System (PAPSS)": "Sistema Pan-Africano de Pagamentos e Liquidação (PAPSS)",
-      "The African Export-Import Bank built PAPSS to enable direct currency-to-currency settlement across Africa, reducing the $5B annual cost of routing African payments through New York and London": "O Banco Africano de Exportação e Importação criou o PAPSS para permitir a liquidação direta de moeda a moeda em toda a África, reduzindo o custo anual de US$ 5 bilhões de encaminhar pagamentos africanos por Nova York e Londres",
       "Drex (the digital real) is the BCB's digital-currency platform program. A retail CBDC has effectively been postponed.": "O Drex (o real digital) é o programa de plataforma de moeda digital do BCB. Uma CBDC de varejo foi, na prática, adiada.",
       "CBDC & Digital Currency Platforms": "Plataformas de CBDC e moedas digitais",
-      "Digital sovereign currencies issued by central banks with programmable features": "Moedas digitais soberanas emitidas por bancos centrais com recursos programáveis",
       "CBDCs & Hybrid Settlement Rails": "CBDCs e infraestruturas híbridas de liquidação",
-      "Digital central bank money working alongside stablecoins and traditional settlement systems": "Moeda digital de banco central operando ao lado de stablecoins e de sistemas de liquidação tradicionais",
       "AI-Native Core Banking Systems": "Core banking nativo em IA",
-      "Banking platforms built with AI at their core, replacing legacy infrastructure": "Plataformas bancárias construídas com IA em seu núcleo, substituindo a infraestrutura legada",
       "Drex has been reworked toward a hybrid institutional settlement and collateral infrastructure, with less dependence on DLT.": "O Drex foi reformulado em direção a uma infraestrutura institucional híbrida de liquidação e garantias, com menor dependência de DLT.",
       "Cross-Border Remittance & FX Corridors": "Corredores internacionais de remessas e câmbio",
-      "Blockchain-based payment networks that bypass traditional banks for faster, cheaper international transfers": "Redes de pagamento baseadas em blockchain que contornam os bancos tradicionais para transferências internacionais mais rápidas e baratas",
       "Cross-Chain Settlement & Liquidity Routing": "Liquidação entre blockchains e roteamento de liquidez",
-      "Protocols that unify fragmented blockchains into a single value layer for smooth cross-chain transactions": "Protocolos que unificam blockchains fragmentadas em uma única camada de valor para transações fluidas entre cadeias",
       "Digital Wallets": "Carteiras digitais",
-      "Software applications storing payment credentials, crypto keys, and identity documents for contactless transactions": "Aplicativos que armazenam credenciais de pagamento, chaves criptográficas e documentos de identidade para transações sem contato",
       "The BCB is studying links between Pix and foreign instant-payment systems (TIPS, multilateral hubs) to cut cross-border costs, which today run through private intermediaries.": "O BCB estuda ligações entre o Pix e sistemas estrangeiros de pagamento instantâneo (TIPS, hubs multilaterais) para reduzir os custos internacionais, que hoje passam por intermediários privados.",
       "Blockchain": "Blockchain",
-      "Distributed ledger recording transactions in cryptographically linked blocks across a decentralized network": "Registro distribuído que grava transações em blocos encadeados criptograficamente em uma rede descentralizada",
       "Pix por aproximação (contactless payments through wallets) and the planned offline contactless Pix depend on wallets holding the payment credentials.": "O Pix por aproximação (pagamentos sem contato por meio de carteiras) e o Pix por aproximação offline planejado dependem de carteiras que guardem as credenciais de pagamento.",
       "Applications": "Aplicativos",
       "Self-Sovereign Identity Wallets": "Carteiras de identidade autossoberana",
-      "Digital wallets that let users store and share verified credentials without relying on centralized authorities": "Carteiras digitais que permitem ao usuário armazenar e compartilhar credenciais verificadas sem depender de autoridades centralizadas",
       "A possible way to share fraud signals across Pix participants without pooling raw customer data, alongside MED 2.0. This is an inference, not an observed BCB plan.": "Uma forma possível de compartilhar sinais de fraude entre participantes do Pix sem reunir dados brutos de clientes, em paralelo ao MED 2.0. É uma inferência, não um plano observado do BCB.",
       "Federated Learning for Financial Risk": "Aprendizado federado para risco financeiro",
-      "Training AI risk models across institutions without sharing raw customer data": "Treinamento de modelos de risco de IA entre instituições sem compartilhar dados brutos de clientes",
       "Synthetic Data Generation Platforms": "Plataformas de geração de dados sintéticos",
-      "AI-generated datasets that replicate real financial patterns without exposing customer information": "Conjuntos de dados gerados por IA que reproduzem padrões financeiros reais sem expor informações de clientes",
       "Explainable AI for Financial Decisions": "IA explicável para decisões financeiras",
-      "Machine learning models that reveal how they reach financial decisions for compliance and trust": "Modelos de aprendizado de máquina que mostram como chegam a decisões financeiras, para fins de conformidade e confiança",
       "Supported by the federal government's news agency and an independent outlet. Only search-result titles and summaries were seen, not the full articles, and the exact day in September 2026 is approximate.": "Sustentado pela agência de notícias do governo federal e por um veículo independente. Foram vistos apenas títulos e resumos de resultados de busca, não as matérias completas, e o dia exato em setembro de 2026 é aproximado.",
       "The limits come from IN BCB 746 and the salary accounts from Resolution BCB 587. Both texts were read.": "Os limites vêm da IN BCB 746 e as contas-salário, da Resolução BCB 587. Os dois textos foram lidos.",
       "Stated in the central bank's own report, as an evaluation and not a plan with a date.": "Afirmado no relatório do próprio banco central, como avaliação e não como plano com data.",
@@ -1683,6 +1669,7 @@
       }
     ]
   },
+  "doc_links": [],
   "starlings_live": null,
   "watchlists": [
     {
@@ -2171,20 +2158,20 @@
       "status": "active",
       "last_scanned_at": "2026-12-20T00:00:00Z",
       "canonical_title": "ASEAN Cross-Border QR Payment Network",
-      "canonical_summary": "Five ASEAN national payment systems (PromptPay, PayNow, QRIS, DuitNow, KHQR) are interlinked for real-time cross-border transfers, reducing settlement from days to seconds.",
+      "canonical_summary": "ASEAN QR payments link national systems for instant cross-border transfers, bypassing SWIFT and traditional banking",
       "collection_label": null,
       "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:mbridge-cross-border-cbdc-platform-58ba655d-74d3-4254-ac38-7c1cd83e85a6",
           "title": "mBridge Cross-Border CBDC Platform",
-          "summary": "Project mBridge, connecting central banks of the UAE, Saudi Arabia, China, Hong Kong, and Thailand, went live in 2025 as the world's first commercial cross-border CBDC payment system, enabling instant settlement that bypasses SWIFT",
+          "summary": "mBridge, a cross-border CBDC platform, went live in 2025 connecting multiple central banks for instant settlement",
           "score": 0.692281
         },
         {
           "tech_id": "tech:pan-african-payment-and-settlement-system-papss-6f7ee20d-aa6e-4b88-9684-7417d6a76a8b",
           "title": "Pan-African Payment and Settlement System (PAPSS)",
-          "summary": "The African Export-Import Bank built PAPSS to enable direct currency-to-currency settlement across Africa, reducing the $5B annual cost of routing African payments through New York and London",
+          "summary": "PAPSS enables instant, local currency cross-border payments in Africa, reducing costs",
           "score": 0.668178
         }
       ]
@@ -2197,20 +2184,20 @@
       "status": "active",
       "last_scanned_at": "2026-12-20T00:00:00Z",
       "canonical_title": "CBDC & Digital Currency Platforms",
-      "canonical_summary": "Digital sovereign currencies issued by central banks with programmable features",
+      "canonical_summary": "Programmable digital currencies issued by central banks, blending fiat stability with digital efficiency",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:cbdcs-hybrid-settlement-rails-07707ced-0013-4d50-8cd4-0aad3bf8780a",
           "title": "CBDCs & Hybrid Settlement Rails",
-          "summary": "Digital central bank money working alongside stablecoins and traditional settlement systems",
+          "summary": "Digital central bank money, stablecoins, and traditional settlement systems interoperate",
           "score": 0.86155
         },
         {
           "tech_id": "tech:ai-native-core-banking-systems-c9528dbf-15bf-4140-85b7-530813ab3248",
           "title": "AI-Native Core Banking Systems",
-          "summary": "Banking platforms built with AI at their core, replacing legacy infrastructure",
+          "summary": "AI-native core banking systems replace legacy infrastructure with embedded AI and modular design",
           "score": 0.727512
         }
       ]
@@ -2223,26 +2210,26 @@
       "status": "active",
       "last_scanned_at": "2026-12-20T00:00:00Z",
       "canonical_title": "CBDCs & Hybrid Settlement Rails",
-      "canonical_summary": "Digital central bank money working alongside stablecoins and traditional settlement systems",
+      "canonical_summary": "Digital central bank money, stablecoins, and traditional settlement systems interoperate",
       "collection_label": null,
       "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:cross-border-remittance-fx-corridors-71d16771-3a8b-4bb1-bc8a-7a3ee21b77dd",
           "title": "Cross-Border Remittance & FX Corridors",
-          "summary": "Blockchain-based payment networks that bypass traditional banks for faster, cheaper international transfers",
+          "summary": "Stablecoin payment networks bypass banks for faster, cheaper international transfers",
           "score": 0.714278
         },
         {
           "tech_id": "tech:cross-chain-settlement-liquidity-routing-8a9600ab-f21c-4ec9-bfcc-5aa14e8a6a1c",
           "title": "Cross-Chain Settlement & Liquidity Routing",
-          "summary": "Protocols that unify fragmented blockchains into a single value layer for smooth cross-chain transactions",
+          "summary": "Protocols unifying blockchains for seamless cross-chain asset and value transfer",
           "score": 0.711208
         },
         {
           "tech_id": "tech:digital-wallets-3322fcac-de2f-483c-b173-4308a712b541",
           "title": "Digital Wallets",
-          "summary": "Software applications storing payment credentials, crypto keys, and identity documents for contactless transactions",
+          "summary": "Software storing payment, crypto, and ID for contactless transactions and digital asset management",
           "score": 0.652746
         }
       ]
@@ -2255,26 +2242,26 @@
       "status": "active",
       "last_scanned_at": "2026-12-20T00:00:00Z",
       "canonical_title": "Cross-Border Remittance & FX Corridors",
-      "canonical_summary": "Blockchain-based payment networks that bypass traditional banks for faster, cheaper international transfers",
+      "canonical_summary": "Stablecoin payment networks bypass banks for faster, cheaper international transfers",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:cbdcs-hybrid-settlement-rails-07707ced-0013-4d50-8cd4-0aad3bf8780a",
           "title": "CBDCs & Hybrid Settlement Rails",
-          "summary": "Digital central bank money working alongside stablecoins and traditional settlement systems",
+          "summary": "Digital central bank money, stablecoins, and traditional settlement systems interoperate",
           "score": 0.714278
         },
         {
           "tech_id": "tech:cross-chain-settlement-liquidity-routing-8a9600ab-f21c-4ec9-bfcc-5aa14e8a6a1c",
           "title": "Cross-Chain Settlement & Liquidity Routing",
-          "summary": "Protocols that unify fragmented blockchains into a single value layer for smooth cross-chain transactions",
+          "summary": "Protocols unifying blockchains for seamless cross-chain asset and value transfer",
           "score": 0.735351
         },
         {
           "tech_id": "tech:blockchain-fc977b95-ad83-42ca-ba06-eaef1a551b0b",
           "title": "Blockchain",
-          "summary": "Distributed ledger recording transactions in cryptographically linked blocks across a decentralized network",
+          "summary": "Distributed ledger for secure, transparent transactions, enabling smart contracts and decentralized applications",
           "score": 0.654332
         }
       ]
@@ -2287,26 +2274,26 @@
       "status": "active",
       "last_scanned_at": "2026-12-20T00:00:00Z",
       "canonical_title": "Digital Wallets",
-      "canonical_summary": "Software applications storing payment credentials, crypto keys, and identity documents for contactless transactions",
+      "canonical_summary": "Software storing payment, crypto, and ID for contactless transactions and digital asset management",
       "collection_label": "Applications",
       "metric1": 9,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:cbdcs-hybrid-settlement-rails-07707ced-0013-4d50-8cd4-0aad3bf8780a",
           "title": "CBDCs & Hybrid Settlement Rails",
-          "summary": "Digital central bank money working alongside stablecoins and traditional settlement systems",
+          "summary": "Digital central bank money, stablecoins, and traditional settlement systems interoperate",
           "score": 0.652746
         },
         {
           "tech_id": "tech:self-sovereign-identity-wallets-74280eca-f764-4788-ba17-14e9d9e89681",
           "title": "Self-Sovereign Identity Wallets",
-          "summary": "Digital wallets that let users store and share verified credentials without relying on centralized authorities",
+          "summary": "Digital wallets for secure, user-controlled sharing of verified credentials",
           "score": 0.76703
         },
         {
           "tech_id": "tech:cbdc-digital-currency-platforms-805ed9fa-d207-4775-bb4c-282dfb42900d",
           "title": "CBDC & Digital Currency Platforms",
-          "summary": "Digital sovereign currencies issued by central banks with programmable features",
+          "summary": "Programmable digital currencies issued by central banks, blending fiat stability with digital efficiency",
           "score": 0.710106
         }
       ]
@@ -2319,26 +2306,26 @@
       "status": "active",
       "last_scanned_at": "2026-12-20T00:00:00Z",
       "canonical_title": "Federated Learning for Financial Risk",
-      "canonical_summary": "Training AI risk models across institutions without sharing raw customer data",
+      "canonical_summary": "AI risk models trained across institutions without sharing sensitive customer data",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:synthetic-data-generation-platforms-d7070034-c922-4376-89ae-e41569cca104",
           "title": "Synthetic Data Generation Platforms",
-          "summary": "AI-generated datasets that replicate real financial patterns without exposing customer information",
+          "summary": "AI-generated datasets replicating financial patterns without customer data exposure",
           "score": 0.748065
         },
         {
           "tech_id": "tech:ai-native-core-banking-systems-c9528dbf-15bf-4140-85b7-530813ab3248",
           "title": "AI-Native Core Banking Systems",
-          "summary": "Banking platforms built with AI at their core, replacing legacy infrastructure",
+          "summary": "AI-native core banking systems replace legacy infrastructure with embedded AI and modular design",
           "score": 0.743407
         },
         {
           "tech_id": "tech:explainable-ai-for-financial-decisions-64884133-a618-46a1-af35-2f7344d9813f",
           "title": "Explainable AI for Financial Decisions",
-          "summary": "Machine learning models that reveal how they reach financial decisions for compliance and trust",
+          "summary": "AI models that explain financial decisions for compliance and trust",
           "score": 0.708308
         }
       ]
@@ -2351,26 +2338,26 @@
       "status": "active",
       "last_scanned_at": "2026-12-20T00:00:00Z",
       "canonical_title": "mBridge Cross-Border CBDC Platform",
-      "canonical_summary": "Project mBridge, connecting central banks of the UAE, Saudi Arabia, China, Hong Kong, and Thailand, went live in 2025 as the world's first commercial cross-border CBDC payment system, enabling instant settlement that bypasses SWIFT",
+      "canonical_summary": "mBridge, a cross-border CBDC platform, went live in 2025 connecting multiple central banks for instant settlement",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:cbdc-digital-currency-platforms-805ed9fa-d207-4775-bb4c-282dfb42900d",
           "title": "CBDC & Digital Currency Platforms",
-          "summary": "Digital sovereign currencies issued by central banks with programmable features",
+          "summary": "Programmable digital currencies issued by central banks, blending fiat stability with digital efficiency",
           "score": 0.665224
         },
         {
           "tech_id": "tech:asean-cross-border-qr-payment-network-8bcb1f67-18b6-4464-aa4f-e9ea459bd499",
           "title": "ASEAN Cross-Border QR Payment Network",
-          "summary": "Five ASEAN national payment systems (PromptPay, PayNow, QRIS, DuitNow, KHQR) are interlinked for real-time cross-border transfers, reducing settlement from days to seconds.",
+          "summary": "ASEAN QR payments link national systems for instant cross-border transfers, bypassing SWIFT and traditional banking",
           "score": 0.692281
         },
         {
           "tech_id": "tech:cross-border-remittance-fx-corridors-71d16771-3a8b-4bb1-bc8a-7a3ee21b77dd",
           "title": "Cross-Border Remittance & FX Corridors",
-          "summary": "Blockchain-based payment networks that bypass traditional banks for faster, cheaper international transfers",
+          "summary": "Stablecoin payment networks bypass banks for faster, cheaper international transfers",
           "score": 0.646623
         }
       ]
@@ -3064,7 +3051,7 @@
       "status": "expected"
     }
   ],
-  "built_at": "2026-12-22T13:01:43.863Z",
+  "built_at": "2026-12-24T16:47:09.108Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3288,7 +3275,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:brazil-payments",
-    "checked_at": "2026-12-22T13:01:43.853Z",
+    "checked_at": "2026-12-24T16:47:09.094Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4196,45 +4183,18 @@
         }
       ]
     },
-    "tech:asean-cross-border-qr-payment-network-8bcb1f67-18b6-4464-aa4f-e9ea459bd499": {
-      "level": 8,
-      "explainer": "asean-cross-border-qr-payment-network",
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2019-02-03",
-          "event": "Bank of Thailand and National Bank of Cambodia signed an MoU in Phnom Penh to develop interoperable QR code payments between the two countries, with a launch hoped for mid-2019. No test is reported yet.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.qdnd.vn/asean-community/asean-news/cambodia-thailand-sign-deal-on-qr-code-based-payment-502632",
-            "title": "Cambodia, Thailand sign deal on QR code-based payment"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-02-18",
-          "event": "Bank of Thailand and National Bank of Cambodia put their interoperable QR link into service: Cambodian tourists scan Thai QR codes in Thailand and pay in riel, up to KHR 5 million a day. It grew out of the 2019 pilot MoU, and the reverse direction was still planned.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://thepaypers.com/fintech/news/thailand-cambodia-launch-cross-border-qr-payments",
-            "title": "Thailand, Cambodia launch cross-border QR payments"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2021-06-18",
-          "event": "Bank Negara Malaysia and the Bank of Thailand launched the DuitNow–PromptPay cross-border QR linkage. Thai users scan DuitNow QR codes to pay Malaysian merchants, with CIMB Thai and Public Bank as the first banks.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.bot.or.th/en/news-and-media/news/news-20210618.html",
-            "title": "Joint Press Release: Launch of the Cross-Border QR Payment Linkage between Malaysia and Thailand"
-          }
-        }
-      ]
-    },
     "tech:mbridge-cross-border-cbdc-platform-58ba655d-74d3-4254-ac38-7c1cd83e85a6": {
       "level": 7,
       "explainer": "mbridge-cross-border-cbdc-platform",
+      "explainer_text": {
+        "headline": "A shared ledger lets central banks pay each other across borders directly.",
+        "caption": "Payments in local currencies can settle in seconds instead of days, without correspondent banks or SWIFT."
+      },
+      "description": [
+        "Project mBridge is a multi-central-bank digital currency platform developed by the BIS Innovation Hub, connecting the central banks of the UAE, Saudi Arabia, China, Hong Kong, and Thailand. In 2025, mBridge transitioned from pilot to live commercial operations, with the UAE executing its first government financial transaction using the Digital Dirham over the platform. The system enables real-time, peer-to-peer cross-border payments between participating central banks without routing through correspondent banks or SWIFT.",
+        "The geopolitical significance of mBridge is substantial. By enabling direct central bank-to-central bank settlement in local currencies, the platform reduces dependence on US dollar-denominated SWIFT infrastructure for international trade. For Gulf states that conduct massive energy trade with China and Asia, this creates an alternative payment rail that is faster (seconds vs. days), cheaper (no correspondent bank fees), and independent of Western financial infrastructure. The UAE's parallel development of its retail Digital Dirham complements the wholesale mBridge system.",
+        "mBridge represents a structural shift in global financial plumbing, and Gulf states are founding members rather than late adopters. The platform's architecture (a shared blockchain-based ledger with central bank sovereignty over domestic currency issuance) provides a model for future CBDC interoperability. As other nations develop CBDCs, mBridge's early participants gain influence over the technical standards and governance frameworks that will shape international digital currency flows for decades."
+      ],
       "history": [
         {
           "level": 2,
@@ -4284,6 +4244,51 @@
           "source": {
             "url": "https://www.bis.org/press/p221026.htm",
             "title": "Project mBridge: pilot with real-value transactions"
+          }
+        }
+      ]
+    },
+    "tech:asean-cross-border-qr-payment-network-8bcb1f67-18b6-4464-aa4f-e9ea459bd499": {
+      "level": 8,
+      "explainer": "asean-cross-border-qr-payment-network",
+      "explainer_text": {
+        "headline": "Linking national instant payment systems lets a QR payment cross a border without SWIFT.",
+        "caption": "Settlement falls from days to seconds, and the payer needs no new app or international bank account."
+      },
+      "description": [
+        "The ASEAN Regional Payment Connectivity (RPC) initiative has successfully interlinked national instant payment systems across Thailand, Singapore, Indonesia, Malaysia, and Cambodia. This network, utilizing QR codes, enables real-time cross-border transfers, drastically reducing settlement times from days to mere seconds. The system eliminates the need for app downloads, international bank accounts, or SWIFT, allowing users to pay in their local currency, with the merchant receiving funds instantly in theirs.",
+        "This development holds significant strategic implications for the region. By establishing a unified financial infrastructure layer, ASEAN nations are reducing their dependence on established Western payment networks and the US dollar clearing system. The potential for this network to encompass intra-regional remittances, a market valued at over $80 billion annually, could lead to the displacement of traditional remittance providers and correspondent banking for these flows.",
+        "While currently operational across five countries, integration with Japan is planned by the end of 2025, with the Philippines and Vietnam next in line. This rapid expansion and increasing adoption highlight the growing momentum of a regional payment ecosystem that offers a speed and simplicity comparable to, but achieved much faster than, Europe's SEPA."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2019-02-03",
+          "event": "Bank of Thailand and National Bank of Cambodia signed an MoU in Phnom Penh to develop interoperable QR code payments between the two countries, with a launch hoped for mid-2019. No test is reported yet.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.qdnd.vn/asean-community/asean-news/cambodia-thailand-sign-deal-on-qr-code-based-payment-502632",
+            "title": "Cambodia, Thailand sign deal on QR code-based payment"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-02-18",
+          "event": "Bank of Thailand and National Bank of Cambodia put their interoperable QR link into service: Cambodian tourists scan Thai QR codes in Thailand and pay in riel, up to KHR 5 million a day. It grew out of the 2019 pilot MoU, and the reverse direction was still planned.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://thepaypers.com/fintech/news/thailand-cambodia-launch-cross-border-qr-payments",
+            "title": "Thailand, Cambodia launch cross-border QR payments"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-06-18",
+          "event": "Bank Negara Malaysia and the Bank of Thailand launched the DuitNow–PromptPay cross-border QR linkage. Thai users scan DuitNow QR codes to pay Malaysian merchants, with CIMB Thai and Public Bank as the first banks.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.bot.or.th/en/news-and-media/news/news-20210618.html",
+            "title": "Joint Press Release: Launch of the Cross-Border QR Payment Linkage between Malaysia and Thailand"
           }
         }
       ]
