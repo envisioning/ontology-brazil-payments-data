@@ -76,7 +76,7 @@
     },
     "updated_at": "2026-12-20T00:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><g transform=\"rotate(0 6 6)\"><path data-seed=\"2 2\" d=\"M0 0H8L12 4H4V7H0Z\"/></g><g transform=\"rotate(180 6 6)\"><path data-seed=\"2 2\" d=\"M0 0H8L12 4H4V7H0Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M1 1H8v1H1Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M1 2H9v1H1Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M1 3H10v1H1Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M1 4H5v1H1Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M1 5H4v1H1ZM8 5H11v1H8Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M1 6H4v1H1ZM8 6H11v1H8Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M7 7H11v1H7Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M2 8H11v1H2Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M3 9H11v1H3Z\"/></g><g style=\"animation-delay:405ms\"><path d=\"M4 10H11v1H4Z\"/></g></svg>",
   "translations": {
     "en": {
       "No Brasil, pessoas e empresas pagam, transferem dinheiro e compartilham dados bancários por sistemas comuns, como o Pix e o Open Finance, com regras do Banco Central. Este mapa acompanha o que novas regras e tecnologias mudam para bancos, fintechs e lojistas.": "In Brazil, people and companies pay, send money and share bank data through common systems such as Pix and Open Finance, under the rules of the central bank. This map follows what new rules and technologies change for banks, fintechs and merchants.",
@@ -3663,15 +3663,6 @@
     "tech:self-sovereign-identity-wallets-74280eca-f764-4788-ba17-14e9d9e89681": {
       "level": 8,
       "explainer": "self-sovereign-identity-wallets",
-      "explainer_text": {
-        "headline": "The wallet shares one signed credential detail and keeps the rest with its owner.",
-        "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
-      },
-      "description": [
-        "Self-Sovereign Identity (SSI) Wallets are digital applications that enable individuals to store, manage, and selectively share verifiable credentials. These credentials, cryptographically signed by trusted issuers, can represent anything from educational degrees to professional licenses. Unlike traditional systems where data is held by centralized entities, SSI wallets place users in control of their identity information. The underlying technology often leverages distributed ledgers and public-key cryptography to ensure the integrity and verifiability of credentials without constant reliance on the issuer.",
-        "These wallets address significant issues in current digital identity management, including data fragmentation, security vulnerabilities, and privacy concerns. By allowing users to share only necessary information (selective disclosure), SSI wallets minimize data exposure and streamline verification processes across various services. This user-centric approach also offers a path for individuals lacking formal identification to build a portable, verifiable digital identity.",
-        "Early implementations are being piloted in sectors like border control, employment, and healthcare, with some jurisdictions exploring SSI for official identification. These systems allow for the presentation of verified credentials from mobile devices, enhancing convenience and privacy. As data privacy becomes a greater concern and digital identity standards evolve, SSI wallets are poised to become a foundational element of user-controlled digital infrastructure."
-      ],
       "history": [
         {
           "level": 1,
