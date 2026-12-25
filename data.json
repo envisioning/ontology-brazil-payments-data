@@ -3650,15 +3650,6 @@
     "tech:self-sovereign-identity-wallets-74280eca-f764-4788-ba17-14e9d9e89681": {
       "level": 8,
       "explainer": "self-sovereign-identity-wallets",
-      "explainer_text": {
-        "headline": "The wallet shares one signed credential detail and keeps the rest with its owner.",
-        "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
-      },
-      "description": [
-        "Self-Sovereign Identity (SSI) Wallets are digital applications that enable individuals to store, manage, and selectively share verifiable credentials. These credentials, cryptographically signed by trusted issuers, can represent anything from educational degrees to professional licenses. Unlike traditional systems where data is held by centralized entities, SSI wallets place users in control of their identity information. The underlying technology often leverages distributed ledgers and public-key cryptography to ensure the integrity and verifiability of credentials without constant reliance on the issuer.",
-        "These wallets address significant issues in current digital identity management, including data fragmentation, security vulnerabilities, and privacy concerns. By allowing users to share only necessary information (selective disclosure), SSI wallets minimize data exposure and streamline verification processes across various services. This user-centric approach also offers a path for individuals lacking formal identification to build a portable, verifiable digital identity.",
-        "Early implementations are being piloted in sectors like border control, employment, and healthcare, with some jurisdictions exploring SSI for official identification. These systems allow for the presentation of verified credentials from mobile devices, enhancing convenience and privacy. As data privacy becomes a greater concern and digital identity standards evolve, SSI wallets are poised to become a foundational element of user-controlled digital infrastructure."
-      ],
       "history": [
         {
           "level": 1,
