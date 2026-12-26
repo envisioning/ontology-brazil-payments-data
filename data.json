@@ -8,7 +8,7 @@
     "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix",
     "locale": "pt-BR",
     "sector": "Banco central / infraestrutura nacional de pagamentos",
-    "summary": "No Brasil, pessoas e empresas pagam, transferem dinheiro e compartilham dados bancários por sistemas comuns, como o Pix e o Open Finance, com regras do Banco Central. Este mapa acompanha o que novas regras e tecnologias mudam para bancos, fintechs e lojistas.",
+    "summary": "No Brasil, pessoas e empresas pagam, transferem dinheiro e compartilham dados bancários por sistemas comuns, como o Pix e o Open Finance, com regras do Banco Central. Este mapa acompanha o que novas regras e tecnologias mudam para bancos, fintechs e lojistas. É um mapa independente, feito a partir de páginas públicas. O Banco Central não fez nem revisou este mapa.",
     "latest_read": {
       "sentences": [
         {
@@ -79,7 +79,7 @@
   "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n\n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n\n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"2\" cy=\"2\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"2 2\" style=\"--x:21.428571428571427%;--y:21.428571428571427%;animation-delay:0ms\" d=\"M0 0H8L12 4H4V7H0Z\"/></g><g transform=\"rotate(180 6 6)\"><circle cx=\"2\" cy=\"2\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"2 2\" style=\"--x:21.428571428571427%;--y:21.428571428571427%;animation-delay:85ms\" d=\"M0 0H8L12 4H4V7H0Z\"/></g></svg>",
   "translations": {
     "en": {
-      "No Brasil, pessoas e empresas pagam, transferem dinheiro e compartilham dados bancários por sistemas comuns, como o Pix e o Open Finance, com regras do Banco Central. Este mapa acompanha o que novas regras e tecnologias mudam para bancos, fintechs e lojistas.": "In Brazil, people and companies pay, send money and share bank data through common systems such as Pix and Open Finance, under the rules of the central bank. This map follows what new rules and technologies change for banks, fintechs and merchants.",
+      "No Brasil, pessoas e empresas pagam, transferem dinheiro e compartilham dados bancários por sistemas comuns, como o Pix e o Open Finance, com regras do Banco Central. Este mapa acompanha o que novas regras e tecnologias mudam para bancos, fintechs e lojistas. É um mapa independente, feito a partir de páginas públicas. O Banco Central não fez nem revisou este mapa.": "In Brazil, people and companies pay, send money and share bank data through common systems such as Pix and Open Finance, under the rules of the central bank. This map follows what new rules and technologies change for banks, fintechs and merchants. It is an independent map from public pages. The central bank did not make it or check it.",
       "Infraestrutura Financeira e de Pagamentos do Brasil": "Brazil's Financial and Payment Infrastructure",
       "Banco central / infraestrutura nacional de pagamentos": "Central bank / national payment infrastructure",
       "Tecnologias emergentes e mudanças regulatórias nos trilhos financeiros e de pagamentos do Brasil": "Emerging technologies and regulatory changes in Brazil's financial and payment rails",
@@ -3051,7 +3051,7 @@
       "status": "expected"
     }
   ],
-  "built_at": "2026-12-24T16:47:09.108Z",
+  "built_at": "2026-12-25T21:11:44.265Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3275,7 +3275,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:brazil-payments",
-    "checked_at": "2026-12-24T16:47:09.094Z",
+    "checked_at": "2026-12-25T21:11:44.248Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -3448,6 +3448,38 @@
             "title": "Bahamas CBDC Tracker"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Central banks are issuing and regulating blockchain-backed tokens called digital state currencies—or central bank digital currencies or CBDCs—which could modernize some of the most antiquated areas of global finance.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Central Bank-Backed Digital Currencies",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-328"
+        },
+        {
+          "year": 2022,
+          "statement": "While digital payment rails have exploded in popularity in recent years, the majority of innovation has occurred in the private sector.",
+          "verdict": "persisted",
+          "about": {
+            "title": "CBDCs",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-389"
+        },
+        {
+          "year": 2023,
+          "statement": "Central bank digital currencies (CBDCs) are digital currencies, issued and regulated by the central bank of its issuing country.",
+          "verdict": "faded",
+          "about": {
+            "title": "CBDCs",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-486"
+        }
       ]
     },
     "tech:ai-native-core-banking-systems-c9528dbf-15bf-4140-85b7-530813ab3248": {
@@ -3560,6 +3592,18 @@
             "title": "Bitspark: world's first end-to-end bitcoin remittance"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "One of the original promises of digital currencies was to make international money transfers faster and cheaper.",
+          "verdict": null,
+          "about": {
+            "title": "Reducing Friction in Cross-Border Transactions",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-143"
+        }
       ]
     },
     "tech:cross-chain-settlement-liquidity-routing-8a9600ab-f21c-4ec9-bfcc-5aa14e8a6a1c": {
@@ -3645,11 +3689,32 @@
             "title": "Cosmos now lets blockchains talk to each other with IBC protocol"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "A fundamental shift is occurring in how different blockchain networks connect and communicate, similar to how the early internet evolved from isolated networks into today’s interconnected web.",
+          "verdict": null,
+          "about": {
+            "title": "Cross-Chain Interoperability Advancements",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-128"
+        }
       ]
     },
     "tech:self-sovereign-identity-wallets-74280eca-f764-4788-ba17-14e9d9e89681": {
       "level": 8,
       "explainer": "self-sovereign-identity-wallets",
+      "explainer_text": {
+        "headline": "The wallet shares one signed credential detail and keeps the rest with its owner.",
+        "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
+      },
+      "description": [
+        "Self-Sovereign Identity (SSI) Wallets are digital applications that enable individuals to store, manage, and selectively share verifiable credentials. These credentials, cryptographically signed by trusted issuers, can represent anything from educational degrees to professional licenses. Unlike traditional systems where data is held by centralized entities, SSI wallets place users in control of their identity information. The underlying technology often leverages distributed ledgers and public-key cryptography to ensure the integrity and verifiability of credentials without constant reliance on the issuer.",
+        "These wallets address significant issues in current digital identity management, including data fragmentation, security vulnerabilities, and privacy concerns. By allowing users to share only necessary information (selective disclosure), SSI wallets minimize data exposure and streamline verification processes across various services. This user-centric approach also offers a path for individuals lacking formal identification to build a portable, verifiable digital identity.",
+        "Early implementations are being piloted in sectors like border control, employment, and healthcare, with some jurisdictions exploring SSI for official identification. These systems allow for the presentation of verified credentials from mobile devices, enhancing convenience and privacy. As data privacy becomes a greater concern and digital identity standards evolve, SSI wallets are poised to become a foundational element of user-controlled digital infrastructure."
+      ],
       "history": [
         {
           "level": 1,
@@ -3700,6 +3765,38 @@
             "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-verified-id-now-generally-available/3295506",
             "title": "Microsoft Entra Verified ID now generally available"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Self-Sovereign Identity",
+          "verdict": "persisted",
+          "about": {
+            "title": "Self-Sovereign Identity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-285"
+        },
+        {
+          "year": 2020,
+          "statement": "Identity management systems have seen a gradual evolution from government issued IDs to email providers and social media accounts.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Self-Sovereign Identity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-366"
+        },
+        {
+          "year": 2025,
+          "statement": "A significant shift is occurring in how organizations handle digital identity and credentials, moving away from centralized databases toward systems that give individuals control over their own information.",
+          "verdict": null,
+          "about": {
+            "title": "Self-Sovereign Identity Solutions with Privacy Focus",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-147"
         }
       ]
     },
@@ -3990,6 +4087,208 @@
             "title": "Worldpay Global Payments Report 2024: Digital Wallet Maturity Ushers in a Golden Age of Payments"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "ARK's research shows globally, mobile value transfers are expected to grow 5-fold and to reach $30 trillion by 2022.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2018-014"
+        },
+        {
+          "year": 2019,
+          "statement": "If the value of a digital wallet customer were that of a bank customer, digital wallet providers could be worth approximately $700 billion in 2023",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2019-003"
+        },
+        {
+          "year": 2019,
+          "statement": "**Calculated based on ARK's estimate that there will be 200 million digital wallet customers by 2023.",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2019-004"
+        },
+        {
+          "year": 2019,
+          "statement": "Mobile Value Transfers Could Reach $55 Trillion by 2022.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2019-005"
+        },
+        {
+          "year": 2020,
+          "statement": "In the US, digital wallets could be valued at $800 billion by 2024, 27x the $29.5 billion today.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2020-026"
+        },
+        {
+          "year": 2020,
+          "statement": "Estimated 220 million digital wallet users in the US by 2024",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2020-027"
+        },
+        {
+          "year": 2020,
+          "statement": "digital wallets will reduce the amount of revolving credit card debt sitting on bank balance sheets from $740 billion in 2018 to $483 billion by 2028.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2020-028"
+        },
+        {
+          "year": 2021,
+          "statement": "According to ARK's research, digital wallets are valued between $250 and $1,900 per user today but could scale to $20,000 per user, representing a $4.6 trillion opportunity in the US by 2025.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2021-015"
+        },
+        {
+          "year": 2021,
+          "statement": "230 Million Digital Wallet Users by 2025",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2021-016"
+        },
+        {
+          "year": 2021,
+          "statement": "bank interest income on credit cards fell more than 10%, or roughly $16 billion in 2020 and is likely to drop more than 25% further, from $130 billion in 2019 to $95 billion by 2025.",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2021-017"
+        },
+        {
+          "year": 2022,
+          "statement": "The US Digital Wallet Opportunity Could Scale 69% At An Annual Rate From More Than $400 Billion In 2021 To $5.7 Trillion In 2026.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2022-019"
+        },
+        {
+          "year": 2022,
+          "statement": "The Global Digital Wallet Opportunity Could Scale 78% At An Annual Rate From $1.1 Trillion To $20 Trillion In 2026.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2022-020"
+        },
+        {
+          "year": 2023,
+          "statement": "US digital wallet users will increase 7% at an annual rate during the next eight years, from ~160 million in 2022 to more than 260 million",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2023-018"
+        },
+        {
+          "year": 2023,
+          "statement": "the number of global digital wallet users increases 8% at an annual rate, hitting 5.6 billion, 65% of the global population, by 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2023-019"
+        },
+        {
+          "year": 2023,
+          "statement": "Closed-Loop Transactions Could Account For More Than 50% Of Digital Wallet Payments By 2030",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2023-020"
+        },
+        {
+          "year": 2024,
+          "statement": "total C2B digital wallet payments should increase 20% at an annual rate during the next seven years, from ~$2 trillion in 2023 to ~$7 trillion in 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2024-021"
+        },
+        {
+          "year": 2024,
+          "statement": "the core revenue of Block's Square, Shopify, and Toast should increase 22% at an annual rate during the next seven years, from $7 billion in 2023 to $27 billion in 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2024-022"
+        },
+        {
+          "year": 2024,
+          "statement": "employee digital wallets could generate $25 billion of gross revenue on the $1 trillion in addressable payroll opportunities in 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2024-023"
+        },
+        {
+          "year": 2025,
+          "statement": "digital wallets empowered by AI purchasing agents ... could account for 72% of all e-commerce transactions by 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2025-006"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital wallets are evolving beyond payments, integrating identity verification, biometric authentication, and flexible spending options.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-579"
+        }
       ]
     },
     "tech:federated-learning-for-financial-risk-157c3658-0f58-484e-aa14-83f600887d6e": {
@@ -4171,6 +4470,46 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-009"
+        },
+        {
+          "year": 2023,
+          "statement": "Artificially generated (or synthetic) data can convincingly represent patient data sets for use in research, training, or other applications.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-139"
+        },
+        {
+          "year": 2024,
+          "statement": "Synthetic health data is artificially generated health data that mimics real data properties without privacy risks.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-572"
+        },
+        {
+          "year": 2025,
+          "statement": "Those with access to fresh information—real-time user interactions, proprietary business data, breaking research— have the advantage.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic data for AI training",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2026-007"
+        },
+        {
+          "year": 2025,
+          "statement": "Synthetic health data offers a privacy-preserving alternative to real-world patient data, enabling AI model training, clinical research, and health care innovations without compromising confidentiality.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-567"
         }
       ]
     },
